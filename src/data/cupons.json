@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.628Z"
+    "atualizadoEm": "2026-11-29T19:02:09.804Z"
   },
   {
     "id": "auto-amazon-1REAL",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.628Z"
+    "atualizadoEm": "2026-11-29T19:02:09.804Z"
   },
   {
     "id": "auto-amazon-OPPO10",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.628Z"
+    "atualizadoEm": "2026-11-29T19:02:09.804Z"
   },
   {
     "id": "auto-amazon-10OFFBF",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.628Z"
+    "atualizadoEm": "2026-11-29T19:02:09.804Z"
   },
   {
     "id": "auto-amazon-MOVEISBLACK",
@@ -76,7 +76,7 @@
     "validade": "Válido até 04/12",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.245Z"
+    "atualizadoEm": "2026-11-29T19:02:10.083Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.632Z"
+    "atualizadoEm": "2026-11-29T19:02:09.782Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.632Z"
+    "atualizadoEm": "2026-11-29T19:02:09.782Z"
   },
   {
     "id": "auto-mercadolivre-WLPMELI",
@@ -109,29 +109,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.632Z"
+    "atualizadoEm": "2026-11-29T19:02:09.782Z"
   },
   {
-    "id": "auto-mercadolivre-PROMOCERTAML",
+    "id": "auto-mercadolivre-SUPERPROMO15",
     "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
+    "codigo": "SUPERPROMO15",
+    "descricao": "Seleção de Moda e Acessórios Masculinos com 15% OFF no Cupom de Desconto Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:02.632Z"
+    "atualizadoEm": "2026-11-29T19:02:09.782Z"
   },
   {
-    "id": "auto-mercadolivre-VALEAGORA",
+    "id": "auto-mercadolivre-DESCONTO",
     "loja": "Mercado Livre",
-    "codigo": "VALEAGORA",
-    "descricao": "Mercado Livre: cupom de 30% OFF em produtos selecionados",
+    "codigo": "DESCONTO",
+    "descricao": "25% OFF em produtos selecionados com cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Válido até 01/01",
+    "validade": "Válido até 01/06",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.240Z"
+    "atualizadoEm": "2026-11-29T19:02:10.011Z"
   },
   {
     "id": "auto-shopee-V0UCH3R002AF",
@@ -142,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.205Z"
+    "atualizadoEm": "2026-11-29T19:02:10.015Z"
   },
   {
     "id": "auto-shopee-C0M3C0U200",
@@ -153,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.205Z"
+    "atualizadoEm": "2026-11-29T19:02:10.015Z"
   },
   {
     "id": "auto-shopee-DESCONTO30AF",
@@ -164,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.205Z"
+    "atualizadoEm": "2026-11-29T19:02:10.015Z"
   },
   {
     "id": "auto-shopee-SHOPEE100AF",
@@ -175,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-29T11:44:03.205Z"
+    "atualizadoEm": "2026-11-29T19:02:10.015Z"
   }
 ]
