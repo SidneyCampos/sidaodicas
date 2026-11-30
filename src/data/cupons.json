@@ -32,7 +32,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.870Z"
+    "atualizadoEm": "2026-11-30T23:57:31.259Z"
+  },
+  {
+    "id": "auto-amazon-1REAL",
+    "loja": "Amazon",
+    "codigo": "1REAL",
+    "descricao": "Seleção de Produtos por R$1 com Cupom Amazon",
+    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-11-30T23:57:31.259Z"
   },
   {
     "id": "auto-amazon-OPPO10",
@@ -43,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.870Z"
+    "atualizadoEm": "2026-11-30T23:57:31.259Z"
   },
   {
     "id": "auto-amazon-10OFFBF",
@@ -54,18 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.870Z"
-  },
-  {
-    "id": "auto-amazon-PRIMEIRA20BF",
-    "loja": "Amazon",
-    "codigo": "PRIMEIRA20BF",
-    "descricao": "Cupom Amazon Hoje de R$20 OFF na Primeira Compra Pelo App",
-    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.870Z"
+    "atualizadoEm": "2026-11-30T23:57:31.259Z"
   },
   {
     "id": "auto-amazon-MOVEISBLACK",
@@ -76,7 +76,7 @@
     "validade": "Válido até 04/12",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.465Z"
+    "atualizadoEm": "2026-11-30T23:57:31.518Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.875Z"
+    "atualizadoEm": "2026-11-30T23:57:31.254Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -98,83 +98,83 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.875Z"
+    "atualizadoEm": "2026-11-30T23:57:31.254Z"
   },
   {
-    "id": "auto-mercadolivre-WLPMELI",
+    "id": "auto-mercadolivre-PROMOCERTAML",
     "loja": "Mercado Livre",
-    "codigo": "WLPMELI",
-    "descricao": "Decorações de Natal com R$40 OFF no Mercado Livre",
+    "codigo": "PROMOCERTAML",
+    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.875Z"
+    "atualizadoEm": "2026-11-30T23:57:31.254Z"
   },
   {
-    "id": "auto-mercadolivre-SUPERPROMO15",
+    "id": "auto-mercadolivre-LEVEAGORA30",
     "loja": "Mercado Livre",
-    "codigo": "SUPERPROMO15",
-    "descricao": "Seleção de Moda e Acessórios Masculinos com 15% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "LEVEAGORA30",
+    "descricao": "Calçados, Joias e Roupas com 30% OFF no Cupom de Desconto Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:02.875Z"
+    "atualizadoEm": "2026-11-30T23:57:31.254Z"
   },
   {
     "id": "auto-mercadolivre-DESCONTO",
     "loja": "Mercado Livre",
     "codigo": "DESCONTO",
-    "descricao": "25% OFF em produtos selecionados com cupom Mercado Livre",
+    "descricao": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Selecionados",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Válido até 01/06",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.450Z"
+    "atualizadoEm": "2026-11-30T23:57:31.607Z"
   },
   {
-    "id": "auto-shopee-V0UCH3R002AF",
+    "id": "auto-shopee-AGORAVAI00AF",
     "loja": "Shopee",
-    "codigo": "V0UCH3R002AF",
-    "descricao": "Economize R$ 40 em seus pedidos aplicando cupom Shopee",
+    "codigo": "AGORAVAI00AF",
+    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
     "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.457Z"
+    "atualizadoEm": "2026-11-30T23:57:31.531Z"
   },
   {
-    "id": "auto-shopee-C0M3C0U200",
+    "id": "auto-shopee-20B4CK99UP",
     "loja": "Shopee",
-    "codigo": "C0M3C0U200",
-    "descricao": "O momento chegou: Aplique cupom Shopee e ganhe R$ 200 OFF",
+    "codigo": "20B4CK99UP",
+    "descricao": "R$ 20 OFF em todo o site com cupom Shopee",
     "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.457Z"
+    "atualizadoEm": "2026-11-30T23:57:31.531Z"
   },
   {
-    "id": "auto-shopee-DESCONTO30AF",
+    "id": "auto-shopee-15B4CK75UP",
     "loja": "Shopee",
-    "codigo": "DESCONTO30AF",
-    "descricao": "Aplique cupom Shopee e ganhe R$ 30 OFF",
+    "codigo": "15B4CK75UP",
+    "descricao": "Cupom Shopee: R$ 15 OFF em todo o site acima de R$ 75",
     "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.457Z"
+    "atualizadoEm": "2026-11-30T23:57:31.531Z"
   },
   {
-    "id": "auto-shopee-SHOPEE100AF",
+    "id": "auto-shopee-5B4CK25UP",
     "loja": "Shopee",
-    "codigo": "SHOPEE100AF",
-    "descricao": "Cupom Shopee concede desconto de R$100",
+    "codigo": "5B4CK25UP",
+    "descricao": "Cupom de desconto Shopee: R$ 5 OFF em todo o site",
     "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-11-30T11:44:03.457Z"
+    "atualizadoEm": "2026-11-30T23:57:31.531Z"
   }
 ]
