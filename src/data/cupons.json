@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.686Z"
+    "atualizadoEm": "2026-12-08T22:14:37.367Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,29 +43,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.686Z"
+    "atualizadoEm": "2026-12-08T22:14:37.367Z"
   },
   {
-    "id": "auto-amazon-DEVOLTA1000",
+    "id": "auto-amazon-APROVEITA50",
     "loja": "Amazon",
-    "codigo": "DEVOLTA1000",
-    "descricao": "Compre iPhone 18 e Ganhe Cupom de Até R$1.000 OFF em Eletrônicos na Amazon",
+    "codigo": "APROVEITA50",
+    "descricao": "Cupom Amazon de 50% OFF em Itens Automotivos e Ferramentas",
     "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.686Z"
+    "atualizadoEm": "2026-12-08T22:14:37.367Z"
   },
   {
-    "id": "auto-amazon-150PRIMEBF",
+    "id": "auto-amazon-CURTENATAL",
     "loja": "Amazon",
-    "codigo": "150PRIMEBF",
-    "descricao": "Cupom Amazon Prime de R$150 OFF na Primeira Compra",
+    "codigo": "CURTENATAL",
+    "descricao": "Cupom Amazon de 40% OFF em Seleção de Beleza e Mercado",
     "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.686Z"
+    "atualizadoEm": "2026-12-08T22:14:37.367Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,51 +76,62 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.693Z"
+    "atualizadoEm": "2026-12-08T22:14:37.404Z"
   },
   {
-    "id": "auto-mercadolivre-MAISQUEOFERTA",
+    "id": "auto-mercadolivre-USMELI",
     "loja": "Mercado Livre",
-    "codigo": "MAISQUEOFERTA",
-    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "USMELI",
+    "descricao": "Cupom Mercado Livre de 10% OFF Acima de R$119 em Lojas Oficiais",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.694Z"
+    "atualizadoEm": "2026-12-08T22:14:37.404Z"
   },
   {
-    "id": "auto-mercadolivre-PROMOCERTAML",
+    "id": "auto-mercadolivre-OFERTAS",
     "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
+    "codigo": "OFERTAS",
+    "descricao": "Cupom Mercado Livre Hoje: Seleção de Tecnologia com 8% OFF",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.694Z"
+    "atualizadoEm": "2026-12-08T22:14:37.404Z"
   },
   {
-    "id": "auto-mercadolivre-LEVEAGORA30",
+    "id": "auto-mercadolivre-OFFPRATECHCASA",
     "loja": "Mercado Livre",
-    "codigo": "LEVEAGORA30",
-    "descricao": "Calçados, Joias e Roupas com 30% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "OFFPRATECHCASA",
+    "descricao": "Tecnologia e Eletros com 10% OFF no Cupom de Desconto Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:02.694Z"
+    "atualizadoEm": "2026-12-08T22:14:37.404Z"
   },
   {
-    "id": "auto-mercadolivre-PELEILUMINADA",
+    "id": "auto-mercadolivre-EXCLUSIVONOMELI",
     "loja": "Mercado Livre",
-    "codigo": "PELEILUMINADA",
-    "descricao": "10% OFF em Beleza com cupom Mercado Livre",
+    "codigo": "EXCLUSIVONOMELI",
+    "descricao": "Garanta 18% OFF com cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Válido até 12/12",
+    "validade": "Válido até 21/12",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:03.298Z"
+    "atualizadoEm": "2026-12-08T22:14:37.903Z"
+  },
+  {
+    "id": "auto-shopee-DEZEMBROSH0AF",
+    "loja": "Shopee",
+    "codigo": "DEZEMBROSH0AF",
+    "descricao": "R$15 OFF Acima de R$89 em Todas as Lojas com Cupom Shopee",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-08T22:14:37.369Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:03.245Z"
+    "atualizadoEm": "2026-12-08T22:14:38.215Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -142,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:03.245Z"
+    "atualizadoEm": "2026-12-08T22:14:38.215Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -153,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:03.245Z"
+    "atualizadoEm": "2026-12-08T22:14:38.215Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -164,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-08T11:44:03.245Z"
+    "atualizadoEm": "2026-12-08T22:14:38.215Z"
   }
 ]
