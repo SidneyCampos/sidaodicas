@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.098Z"
+    "atualizadoEm": "2026-12-10T11:44:02.746Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.098Z"
+    "atualizadoEm": "2026-12-10T11:44:02.746Z"
   },
   {
     "id": "auto-amazon-APROVEITA50",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.098Z"
+    "atualizadoEm": "2026-12-10T11:44:02.746Z"
   },
   {
     "id": "auto-amazon-CURTENATAL",
@@ -65,40 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.098Z"
-  },
-  {
-    "id": "auto-mercadolivre-M9MELI",
-    "loja": "Mercado Livre",
-    "codigo": "M9MELI",
-    "descricao": "Cupom Mercado Livre de R$120 OFF Acima de R$999 em Todo o Site",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.093Z"
-  },
-  {
-    "id": "auto-mercadolivre-MELIVC",
-    "loja": "Mercado Livre",
-    "codigo": "MELIVC",
-    "descricao": "Cupom Mercado Livre Hoje: R$50 OFF em Todo o Site nas Compras Acima de R$399",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.094Z"
-  },
-  {
-    "id": "auto-mercadolivre-MELI03",
-    "loja": "Mercado Livre",
-    "codigo": "MELI03",
-    "descricao": "R$20 OFF nas Compras Acima de R$119 em Todo o Site do Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.094Z"
+    "atualizadoEm": "2026-12-10T11:44:02.746Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -109,18 +76,51 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.094Z"
+    "atualizadoEm": "2026-12-10T11:44:02.754Z"
   },
   {
-    "id": "auto-mercadolivre-AQUINOMELI",
+    "id": "auto-mercadolivre-MAISQUEOFERTA",
     "loja": "Mercado Livre",
-    "codigo": "AQUINOMELI",
-    "descricao": "Garanta 8% OFF em Eletrônicos com cupom Mercado Livre",
+    "codigo": "MAISQUEOFERTA",
+    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Válido até 10/12",
+    "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.750Z"
+    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+  },
+  {
+    "id": "auto-mercadolivre-PROMOCERTAML",
+    "loja": "Mercado Livre",
+    "codigo": "PROMOCERTAML",
+    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+  },
+  {
+    "id": "auto-mercadolivre-LEVEAGORA30",
+    "loja": "Mercado Livre",
+    "codigo": "LEVEAGORA30",
+    "descricao": "Calçados, Joias e Roupas com 30% OFF no Cupom de Desconto Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+  },
+  {
+    "id": "auto-mercadolivre-EXCLUSIVONOMELI",
+    "loja": "Mercado Livre",
+    "codigo": "EXCLUSIVONOMELI",
+    "descricao": "Cupom Mercado Livre: 18% OFF acima de R$ 1 (até R$ 500) em Moda, Casa e mais",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Válido até 21/12",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-10T11:44:03.411Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,7 +131,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:25.131Z"
+    "atualizadoEm": "2026-12-10T11:44:02.709Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -142,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:26.367Z"
+    "atualizadoEm": "2026-12-10T11:44:03.215Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -153,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:26.367Z"
+    "atualizadoEm": "2026-12-10T11:44:03.215Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -164,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:26.367Z"
+    "atualizadoEm": "2026-12-10T11:44:03.215Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -175,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T01:20:26.367Z"
+    "atualizadoEm": "2026-12-10T11:44:03.215Z"
   }
 ]
