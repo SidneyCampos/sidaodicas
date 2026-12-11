@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.746Z"
+    "atualizadoEm": "2026-12-11T04:12:44.182Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.746Z"
+    "atualizadoEm": "2026-12-11T04:12:44.182Z"
   },
   {
     "id": "auto-amazon-APROVEITA50",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.746Z"
+    "atualizadoEm": "2026-12-11T04:12:44.182Z"
   },
   {
     "id": "auto-amazon-CURTENATAL",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.746Z"
+    "atualizadoEm": "2026-12-11T04:12:44.182Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,7 +76,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+    "atualizadoEm": "2026-12-11T04:12:44.172Z"
+  },
+  {
+    "id": "auto-mercadolivre-OFFHOJE",
+    "loja": "Mercado Livre",
+    "codigo": "OFFHOJE",
+    "descricao": "Tecnologia com 10% OFF no Cupom de Desconto Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-11T04:12:44.172Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -87,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+    "atualizadoEm": "2026-12-11T04:12:44.172Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -98,29 +109,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.754Z"
+    "atualizadoEm": "2026-12-11T04:12:44.172Z"
   },
   {
-    "id": "auto-mercadolivre-LEVEAGORA30",
+    "id": "auto-mercadolivre-PERFUMES10OFF",
     "loja": "Mercado Livre",
-    "codigo": "LEVEAGORA30",
-    "descricao": "Calçados, Joias e Roupas com 30% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "PERFUMES10OFF",
+    "descricao": "Cupom Mercado Livre: 10% OFF em Beleza acima de R$ 120",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.754Z"
-  },
-  {
-    "id": "auto-mercadolivre-EXCLUSIVONOMELI",
-    "loja": "Mercado Livre",
-    "codigo": "EXCLUSIVONOMELI",
-    "descricao": "Cupom Mercado Livre: 18% OFF acima de R$ 1 (até R$ 500) em Moda, Casa e mais",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Válido até 21/12",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:03.411Z"
+    "atualizadoEm": "2026-12-11T04:12:44.747Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,7 +131,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:02.709Z"
+    "atualizadoEm": "2026-12-11T04:12:44.221Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -142,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:03.215Z"
+    "atualizadoEm": "2026-12-11T04:12:45.026Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -153,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:03.215Z"
+    "atualizadoEm": "2026-12-11T04:12:45.026Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -164,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:03.215Z"
+    "atualizadoEm": "2026-12-11T04:12:45.026Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -175,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-10T11:44:03.215Z"
+    "atualizadoEm": "2026-12-11T04:12:45.026Z"
   }
 ]
