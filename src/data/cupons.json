@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.200Z"
+    "atualizadoEm": "2026-12-12T11:44:02.436Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.200Z"
+    "atualizadoEm": "2026-12-12T11:44:02.437Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.200Z"
+    "atualizadoEm": "2026-12-12T11:44:02.437Z"
   },
   {
     "id": "auto-amazon-CURTENATAL",
@@ -65,62 +65,51 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.200Z"
+    "atualizadoEm": "2026-12-12T11:44:02.437Z"
   },
   {
-    "id": "auto-mercadolivre-MAISQUEOFERTA",
+    "id": "auto-mercadolivre-SEMPREOFF",
     "loja": "Mercado Livre",
-    "codigo": "MAISQUEOFERTA",
-    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "SEMPREOFF",
+    "descricao": "Cupom Mercado Livre de 15% OFF em Todo o Site",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.203Z"
+    "atualizadoEm": "2026-12-12T11:44:02.455Z"
   },
   {
-    "id": "auto-mercadolivre-ECONOMIZEI",
+    "id": "auto-mercadolivre-MODANOMELI",
     "loja": "Mercado Livre",
-    "codigo": "ECONOMIZEI",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Até 300 itens",
+    "codigo": "MODANOMELI",
+    "descricao": "Cupom de Desconto Mercado Livre em Seleção de Moda com até 10% OFF",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.203Z"
+    "atualizadoEm": "2026-12-12T11:44:02.455Z"
   },
   {
-    "id": "auto-mercadolivre-PROMOCERTAML",
+    "id": "auto-mercadolivre-PISTAEMDIA",
     "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
+    "codigo": "PISTAEMDIA",
+    "descricao": "Itens Automotivos com 8% OFF no Cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.203Z"
+    "atualizadoEm": "2026-12-12T11:44:02.455Z"
   },
   {
-    "id": "auto-mercadolivre-10OFFPERFUMES",
+    "id": "auto-mercadolivre-LARDECORADO",
     "loja": "Mercado Livre",
-    "codigo": "10OFFPERFUMES",
-    "descricao": "Seleção de Perfumes com 10% OFF no Cupom Mercado Livre",
+    "codigo": "LARDECORADO",
+    "descricao": "Seleção 8% OFF em Casa e Decoração no Cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.203Z"
-  },
-  {
-    "id": "auto-mercadolivre-DUCRAY20",
-    "loja": "Mercado Livre",
-    "codigo": "DUCRAY20",
-    "descricao": "Mercado Livre: cupom de 20% OFF em Beleza acima de R$ 1",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.851Z"
+    "atualizadoEm": "2026-12-12T11:44:02.455Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,7 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:53.205Z"
+    "atualizadoEm": "2026-12-12T11:44:02.441Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -142,7 +131,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:54.961Z"
+    "atualizadoEm": "2026-12-12T11:44:03.061Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -153,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:54.961Z"
+    "atualizadoEm": "2026-12-12T11:44:03.061Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -164,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:54.961Z"
+    "atualizadoEm": "2026-12-12T11:44:03.061Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -175,6 +164,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-12T03:58:54.961Z"
+    "atualizadoEm": "2026-12-12T11:44:03.061Z"
   }
 ]
