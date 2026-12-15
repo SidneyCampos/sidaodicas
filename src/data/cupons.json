@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.824Z"
+    "atualizadoEm": "2026-12-15T11:44:02.539Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.824Z"
+    "atualizadoEm": "2026-12-15T11:44:02.539Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.824Z"
+    "atualizadoEm": "2026-12-15T11:44:02.539Z"
   },
   {
     "id": "auto-amazon-SAMSUNG200",
@@ -65,29 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.824Z"
-  },
-  {
-    "id": "auto-mercadolivre-MELIRO",
-    "loja": "Mercado Livre",
-    "codigo": "MELIRO",
-    "descricao": "Cupom Mercado Livre de R$40 OFF em Todo o Site",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.829Z"
-  },
-  {
-    "id": "auto-mercadolivre-MAISQUEOFERTA",
-    "loja": "Mercado Livre",
-    "codigo": "MAISQUEOFERTA",
-    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.830Z"
+    "atualizadoEm": "2026-12-15T11:44:02.539Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -98,7 +76,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.830Z"
+    "atualizadoEm": "2026-12-15T11:44:02.547Z"
+  },
+  {
+    "id": "auto-mercadolivre-SHOWDEPROMO",
+    "loja": "Mercado Livre",
+    "codigo": "SHOWDEPROMO",
+    "descricao": "Cupom de Desconto Mercado Livre de 20% OFF em Suplementos Selecionados",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-15T11:44:02.547Z"
+  },
+  {
+    "id": "auto-mercadolivre-MAISQUEOFERTA",
+    "loja": "Mercado Livre",
+    "codigo": "MAISQUEOFERTA",
+    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-15T11:44:02.547Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -109,7 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.830Z"
+    "atualizadoEm": "2026-12-15T11:44:02.547Z"
   },
   {
     "id": "auto-mercadolivre-PARABABYS",
@@ -120,7 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:36.375Z"
+    "atualizadoEm": "2026-12-15T11:44:03.145Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,7 +131,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:35.819Z"
+    "atualizadoEm": "2026-12-15T11:44:02.506Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -142,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:36.913Z"
+    "atualizadoEm": "2026-12-15T11:44:03.137Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -153,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:36.913Z"
+    "atualizadoEm": "2026-12-15T11:44:03.137Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -164,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:36.913Z"
+    "atualizadoEm": "2026-12-15T11:44:03.137Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -175,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-15T08:21:36.913Z"
+    "atualizadoEm": "2026-12-15T11:44:03.137Z"
   }
 ]
