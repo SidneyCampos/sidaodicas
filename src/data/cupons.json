@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.978Z"
+    "atualizadoEm": "2026-12-16T11:44:02.372Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.978Z"
+    "atualizadoEm": "2026-12-16T11:44:02.372Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.978Z"
+    "atualizadoEm": "2026-12-16T11:44:02.372Z"
   },
   {
     "id": "auto-amazon-SAMSUNG200",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.978Z"
+    "atualizadoEm": "2026-12-16T11:44:02.372Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.982Z"
+    "atualizadoEm": "2026-12-16T11:44:02.401Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.982Z"
+    "atualizadoEm": "2026-12-16T11:44:02.401Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.982Z"
+    "atualizadoEm": "2026-12-16T11:44:02.402Z"
   },
   {
     "id": "auto-mercadolivre-10OFFPERFUMES",
@@ -109,7 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.982Z"
+    "atualizadoEm": "2026-12-16T11:44:02.402Z"
   },
   {
     "id": "auto-mercadolivre-PARABABYS",
@@ -120,7 +120,7 @@
     "validade": "Válido até 19/12",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:24.373Z"
+    "atualizadoEm": "2026-12-16T11:44:02.537Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,50 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:23.971Z"
-  },
-  {
-    "id": "auto-shopee-AGORAVAI00AF",
-    "loja": "Shopee",
-    "codigo": "AGORAVAI00AF",
-    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:24.697Z"
-  },
-  {
-    "id": "auto-shopee-20B4CK99UP",
-    "loja": "Shopee",
-    "codigo": "20B4CK99UP",
-    "descricao": "R$ 20 OFF em todo o site com cupom Shopee",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:24.697Z"
-  },
-  {
-    "id": "auto-shopee-15B4CK75UP",
-    "loja": "Shopee",
-    "codigo": "15B4CK75UP",
-    "descricao": "Cupom Shopee: R$ 15 OFF em todo o site acima de R$ 75",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:24.697Z"
-  },
-  {
-    "id": "auto-shopee-5B4CK25UP",
-    "loja": "Shopee",
-    "codigo": "5B4CK25UP",
-    "descricao": "Cupom de desconto Shopee: R$ 5 OFF em todo o site",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T04:57:24.697Z"
+    "atualizadoEm": "2026-12-16T11:44:02.366Z"
   }
 ]
