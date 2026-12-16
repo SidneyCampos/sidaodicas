@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.372Z"
+    "atualizadoEm": "2026-12-16T20:11:07.665Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.372Z"
+    "atualizadoEm": "2026-12-16T20:11:07.665Z"
+  },
+  {
+    "id": "auto-amazon-NOTE200",
+    "loja": "Amazon",
+    "codigo": "NOTE200",
+    "descricao": "Cupom Amazon: Seleção de Notebooks com R$ 200 OFF",
+    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:07.665Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,18 +65,40 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.372Z"
+    "atualizadoEm": "2026-12-16T20:11:07.665Z"
   },
   {
-    "id": "auto-amazon-SAMSUNG200",
-    "loja": "Amazon",
-    "codigo": "SAMSUNG200",
-    "descricao": "Cupom de Desconto Amazon de R$200 OFF em Celulares Samsung Selecionados",
-    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
+    "id": "auto-mercadolivre-SHJDMEL17",
+    "loja": "Mercado Livre",
+    "codigo": "SHJDMEL17",
+    "descricao": "Cupom Mercado Livre de R$100 OFF em Todo Site",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.372Z"
+    "atualizadoEm": "2026-12-16T20:11:07.676Z"
+  },
+  {
+    "id": "auto-mercadolivre-M26ELI",
+    "loja": "Mercado Livre",
+    "codigo": "M26ELI",
+    "descricao": "Cupom Mercado Livre Hoje: Todo Site com R$40 OFF",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:07.676Z"
+  },
+  {
+    "id": "auto-mercadolivre-JMELIL18",
+    "loja": "Mercado Livre",
+    "codigo": "JMELIL18",
+    "descricao": "R$20 OFF no Cupom de Desconto Mercado Livre acima de R$119",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:07.676Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,51 +109,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.401Z"
+    "atualizadoEm": "2026-12-16T20:11:07.676Z"
   },
   {
-    "id": "auto-mercadolivre-MAISQUEOFERTA",
+    "id": "auto-mercadolivre-VANTAGEMHOJE",
     "loja": "Mercado Livre",
-    "codigo": "MAISQUEOFERTA",
-    "descricao": "Produtos Selecionados com 25% OFF no Cupom de Desconto Mercado Livre",
+    "codigo": "VANTAGEMHOJE",
+    "descricao": "Garanta 8% OFF em Tecnologia com cupom #nomedaloja",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.401Z"
-  },
-  {
-    "id": "auto-mercadolivre-PROMOCERTAML",
-    "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.402Z"
-  },
-  {
-    "id": "auto-mercadolivre-10OFFPERFUMES",
-    "loja": "Mercado Livre",
-    "codigo": "10OFFPERFUMES",
-    "descricao": "Seleção de Perfumes com 10% OFF no Cupom Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.402Z"
-  },
-  {
-    "id": "auto-mercadolivre-PARABABYS",
-    "loja": "Mercado Livre",
-    "codigo": "PARABABYS",
-    "descricao": "Cupom Mercado Livre: 12% OFF acima de R$ 129 (até R$ 50) em Brinquedos e Bebês",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Válido até 19/12",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.537Z"
+    "atualizadoEm": "2026-12-16T20:11:08.038Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,6 +131,50 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-16T11:44:02.366Z"
+    "atualizadoEm": "2026-12-16T20:11:07.682Z"
+  },
+  {
+    "id": "auto-shopee-AGORAVAI00AF",
+    "loja": "Shopee",
+    "codigo": "AGORAVAI00AF",
+    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:08.285Z"
+  },
+  {
+    "id": "auto-shopee-20B4CK99UP",
+    "loja": "Shopee",
+    "codigo": "20B4CK99UP",
+    "descricao": "R$ 20 OFF em todo o site com cupom Shopee",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:08.285Z"
+  },
+  {
+    "id": "auto-shopee-15B4CK75UP",
+    "loja": "Shopee",
+    "codigo": "15B4CK75UP",
+    "descricao": "Cupom Shopee: R$ 15 OFF em todo o site acima de R$ 75",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:08.285Z"
+  },
+  {
+    "id": "auto-shopee-5B4CK25UP",
+    "loja": "Shopee",
+    "codigo": "5B4CK25UP",
+    "descricao": "Cupom de desconto Shopee: R$ 5 OFF em todo o site",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-16T20:11:08.285Z"
   }
 ]
