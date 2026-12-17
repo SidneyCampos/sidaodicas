@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.285Z"
+    "atualizadoEm": "2026-12-17T22:41:04.091Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.285Z"
+    "atualizadoEm": "2026-12-17T22:41:04.091Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.285Z"
+    "atualizadoEm": "2026-12-17T22:41:04.091Z"
   },
   {
     "id": "auto-amazon-NOTE200",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.285Z"
+    "atualizadoEm": "2026-12-17T22:41:04.091Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.289Z"
+    "atualizadoEm": "2026-12-17T22:41:04.193Z"
   },
   {
     "id": "auto-mercadolivre-TECHMELIMAIS",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.289Z"
+    "atualizadoEm": "2026-12-17T22:41:04.193Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.289Z"
+    "atualizadoEm": "2026-12-17T22:41:04.193Z"
   },
   {
     "id": "auto-mercadolivre-BLOCOSML",
@@ -109,18 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.289Z"
-  },
-  {
-    "id": "auto-mercadolivre-VANTAGEMHOJE",
-    "loja": "Mercado Livre",
-    "codigo": "VANTAGEMHOJE",
-    "descricao": "Garanta 8% OFF em Tecnologia com cupom #nomedaloja",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.970Z"
+    "atualizadoEm": "2026-12-17T22:41:04.193Z"
   },
   {
     "id": "auto-shopee-DEZEMBROSH0AF",
@@ -131,6 +120,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-17T17:07:09.261Z"
+    "atualizadoEm": "2026-12-17T22:41:04.088Z"
   }
 ]
