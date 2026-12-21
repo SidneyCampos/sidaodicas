@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.736Z"
+    "atualizadoEm": "2026-12-21T20:05:56.247Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.736Z"
+    "atualizadoEm": "2026-12-21T20:05:56.247Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,29 +54,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.736Z"
+    "atualizadoEm": "2026-12-21T20:05:56.247Z"
   },
   {
-    "id": "auto-amazon-SAMSUNG200",
+    "id": "auto-amazon-CARTAONOVO70",
     "loja": "Amazon",
-    "codigo": "SAMSUNG200",
-    "descricao": "Cupom de Desconto Amazon de R$200 OFF em Celulares Samsung Selecionados",
+    "codigo": "CARTAONOVO70",
+    "descricao": "Cupom Cartão Amazon de 25% OFF na Primeira Compra",
     "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.736Z"
-  },
-  {
-    "id": "auto-amazon-30NOVODOT",
-    "loja": "Amazon",
-    "codigo": "30NOVODOT",
-    "descricao": "Compre o novo Echo Dot com R$30 OFF usando o cupom Amazon",
-    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
-    "validade": "Válido até 25/12",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.371Z"
+    "atualizadoEm": "2026-12-21T20:05:56.247Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -87,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.758Z"
+    "atualizadoEm": "2026-12-21T20:05:56.264Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -98,29 +87,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.758Z"
+    "atualizadoEm": "2026-12-21T20:05:56.264Z"
   },
   {
-    "id": "auto-mercadolivre-PROMOCERTAML",
+    "id": "auto-mercadolivre-MELITD",
     "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Roupas, Acessórios e Calçados",
+    "codigo": "MELITD",
+    "descricao": "Código Pomocional com 15% OFF em Entregas Full no Cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.758Z"
+    "atualizadoEm": "2026-12-21T20:05:56.264Z"
   },
   {
-    "id": "auto-mercadolivre-10OFFPERFUMES",
+    "id": "auto-mercadolivre-NATALDIVERTIDO",
     "loja": "Mercado Livre",
-    "codigo": "10OFFPERFUMES",
-    "descricao": "Seleção de Perfumes com 10% OFF no Cupom Mercado Livre",
+    "codigo": "NATALDIVERTIDO",
+    "descricao": "Cupom Mercado Livre em Brinquedos com 35% OFF",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.758Z"
+    "atualizadoEm": "2026-12-21T20:05:56.264Z"
   },
   {
     "id": "auto-mercadolivre-VANTAGEMHOJE",
@@ -131,18 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.421Z"
-  },
-  {
-    "id": "auto-shopee-DEZEMBROSH0AF",
-    "loja": "Shopee",
-    "codigo": "DEZEMBROSH0AF",
-    "descricao": "R$15 OFF Acima de R$89 em Todas as Lojas com Cupom Shopee",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:02.730Z"
+    "atualizadoEm": "2026-12-21T20:05:57.018Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -153,7 +131,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.382Z"
+    "atualizadoEm": "2026-12-21T20:05:57.523Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -164,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.382Z"
+    "atualizadoEm": "2026-12-21T20:05:57.523Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -175,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.382Z"
+    "atualizadoEm": "2026-12-21T20:05:57.523Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -186,6 +164,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-21T11:44:03.382Z"
+    "atualizadoEm": "2026-12-21T20:05:57.523Z"
   }
 ]
