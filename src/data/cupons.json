@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.068Z"
+    "atualizadoEm": "2026-12-22T23:42:30.144Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.068Z"
+    "atualizadoEm": "2026-12-22T23:42:30.144Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.068Z"
+    "atualizadoEm": "2026-12-22T23:42:30.144Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.068Z"
+    "atualizadoEm": "2026-12-22T23:42:30.144Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,7 +76,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.159Z"
+    "atualizadoEm": "2026-12-22T23:42:30.147Z"
+  },
+  {
+    "id": "auto-mercadolivre-LVMELI",
+    "loja": "Mercado Livre",
+    "codigo": "LVMELI",
+    "descricao": "Cupom Mercado Livre Hoje 10% OFF em Lojas Oficiais",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-22T23:42:30.147Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -87,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.159Z"
+    "atualizadoEm": "2026-12-22T23:42:30.147Z"
   },
   {
     "id": "auto-mercadolivre-10OFFPERFUMES",
@@ -98,18 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.159Z"
-  },
-  {
-    "id": "auto-mercadolivre-KITSDEPRESENTE",
-    "loja": "Mercado Livre",
-    "codigo": "KITSDEPRESENTE",
-    "descricao": "15% OFF no Cupom de Desconto Mercado Livre em Kits Presenteáveis",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.159Z"
+    "atualizadoEm": "2026-12-22T23:42:30.147Z"
   },
   {
     "id": "auto-shopee-SH0F3L1ZN4TAL",
@@ -120,6 +120,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T17:52:48.140Z"
+    "atualizadoEm": "2026-12-22T23:42:30.140Z"
   }
 ]
