@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.657Z"
+    "atualizadoEm": "2026-12-22T17:52:48.068Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.657Z"
+    "atualizadoEm": "2026-12-22T17:52:48.068Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.657Z"
+    "atualizadoEm": "2026-12-22T17:52:48.068Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,18 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.657Z"
-  },
-  {
-    "id": "auto-amazon-30NOVODOT",
-    "loja": "Amazon",
-    "codigo": "30NOVODOT",
-    "descricao": "Compre o novo Echo Dot com R$30 OFF usando o cupom Amazon",
-    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
-    "validade": "Válido até 25/12",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:03.246Z"
+    "atualizadoEm": "2026-12-22T17:52:48.068Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -87,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.653Z"
+    "atualizadoEm": "2026-12-22T17:52:48.159Z"
   },
   {
     "id": "auto-mercadolivre-MAISQUEOFERTA",
@@ -98,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.653Z"
+    "atualizadoEm": "2026-12-22T17:52:48.159Z"
   },
   {
     "id": "auto-mercadolivre-10OFFPERFUMES",
@@ -109,29 +98,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.653Z"
+    "atualizadoEm": "2026-12-22T17:52:48.159Z"
   },
   {
-    "id": "auto-mercadolivre-VICHY15OFF",
+    "id": "auto-mercadolivre-KITSDEPRESENTE",
     "loja": "Mercado Livre",
-    "codigo": "VICHY15OFF",
-    "descricao": "15% OFF emSkin Care no Cupom de Desconto Mercado Livre",
+    "codigo": "KITSDEPRESENTE",
+    "descricao": "15% OFF no Cupom de Desconto Mercado Livre em Kits Presenteáveis",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.653Z"
-  },
-  {
-    "id": "auto-mercadolivre-VANTAGEMHOJE",
-    "loja": "Mercado Livre",
-    "codigo": "VANTAGEMHOJE",
-    "descricao": "Garanta 8% OFF em Tecnologia com cupom #nomedaloja",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:03.295Z"
+    "atualizadoEm": "2026-12-22T17:52:48.159Z"
   },
   {
     "id": "auto-shopee-SH0F3L1ZN4TAL",
@@ -142,6 +120,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-22T11:44:02.639Z"
+    "atualizadoEm": "2026-12-22T17:52:48.140Z"
   }
 ]
