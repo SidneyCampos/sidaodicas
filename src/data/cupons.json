@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.029Z"
+    "atualizadoEm": "2026-12-24T11:44:02.559Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.029Z"
+    "atualizadoEm": "2026-12-24T11:44:02.559Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.029Z"
+    "atualizadoEm": "2026-12-24T11:44:02.559Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,18 +65,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.029Z"
+    "atualizadoEm": "2026-12-24T11:44:02.559Z"
   },
   {
-    "id": "auto-mercadolivre-OXMELI",
-    "loja": "Mercado Livre",
-    "codigo": "OXMELI",
-    "descricao": "Cupom Mercado Livre de R$40 OFF em Todo Site",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
+    "id": "auto-amazon-30NOVODOT",
+    "loja": "Amazon",
+    "codigo": "30NOVODOT",
+    "descricao": "Compre o novo Echo Dot com R$30 OFF usando o cupom Amazon",
+    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
+    "validade": "Válido até 25/12",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.016Z"
+    "atualizadoEm": "2026-12-24T11:44:03.220Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.017Z"
+    "atualizadoEm": "2026-12-24T11:44:02.565Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZAMAIS30",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.017Z"
+    "atualizadoEm": "2026-12-24T11:44:02.565Z"
   },
   {
     "id": "auto-mercadolivre-PRECOSPECIALML30",
@@ -109,29 +109,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.017Z"
+    "atualizadoEm": "2026-12-24T11:44:02.565Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZAMAIS25",
     "loja": "Mercado Livre",
     "codigo": "ECONOMIZAMAIS25",
-    "descricao": "Use o cupom Mercado Livre e ganhe 25% OFF em produtos selecionados",
+    "descricao": "25% OFF em Informática, Moda e Produtos de Beleza usando Cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.556Z"
+    "atualizadoEm": "2026-12-24T11:44:02.565Z"
   },
   {
-    "id": "auto-shopee-SH0F3L1ZN4TAL",
-    "loja": "Shopee",
-    "codigo": "SH0F3L1ZN4TAL",
-    "descricao": "R$50 OFF Acima de R$120 em Todas as Lojas com Cupom Shopee",
-    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "id": "auto-mercadolivre-ECONOMIACOMMELI25",
+    "loja": "Mercado Livre",
+    "codigo": "ECONOMIACOMMELI25",
+    "descricao": "25% OFF em produtos selecionados com cupom Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.003Z"
+    "atualizadoEm": "2026-12-24T11:44:03.015Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -142,7 +142,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.826Z"
+    "atualizadoEm": "2026-12-24T11:44:03.224Z"
   },
   {
     "id": "auto-shopee-20B4CK99UP",
@@ -153,7 +153,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.826Z"
+    "atualizadoEm": "2026-12-24T11:44:03.224Z"
   },
   {
     "id": "auto-shopee-15B4CK75UP",
@@ -164,7 +164,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.826Z"
+    "atualizadoEm": "2026-12-24T11:44:03.224Z"
   },
   {
     "id": "auto-shopee-5B4CK25UP",
@@ -175,6 +175,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-23T23:40:15.826Z"
+    "atualizadoEm": "2026-12-24T11:44:03.224Z"
   }
 ]
