@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.558Z"
+    "atualizadoEm": "2026-12-25T11:44:02.538Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.558Z"
+    "atualizadoEm": "2026-12-25T11:44:02.538Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.558Z"
+    "atualizadoEm": "2026-12-25T11:44:02.538Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,18 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.558Z"
-  },
-  {
-    "id": "auto-amazon-30NOVODOT",
-    "loja": "Amazon",
-    "codigo": "30NOVODOT",
-    "descricao": "Compre o novo Echo Dot com R$30 OFF usando o cupom Amazon",
-    "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
-    "validade": "Válido até 25/12",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:14.342Z"
+    "atualizadoEm": "2026-12-25T11:44:02.538Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZAMAIS30",
@@ -87,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.539Z"
+    "atualizadoEm": "2026-12-25T11:44:02.548Z"
   },
   {
     "id": "auto-mercadolivre-PRECOSPECIALML30",
@@ -98,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.539Z"
+    "atualizadoEm": "2026-12-25T11:44:02.549Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZAMAIS25",
@@ -109,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.540Z"
+    "atualizadoEm": "2026-12-25T11:44:02.549Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIACOMMELI25",
@@ -120,6 +109,17 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-24T23:22:13.540Z"
+    "atualizadoEm": "2026-12-25T11:44:02.549Z"
+  },
+  {
+    "id": "auto-shopee-AGORAVAI00AF",
+    "loja": "Shopee",
+    "codigo": "AGORAVAI00AF",
+    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-25T11:44:03.141Z"
   }
 ]
