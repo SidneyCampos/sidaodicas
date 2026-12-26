@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.701Z"
+    "atualizadoEm": "2026-12-26T11:44:02.365Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.701Z"
+    "atualizadoEm": "2026-12-26T11:44:02.365Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.701Z"
+    "atualizadoEm": "2026-12-26T11:44:02.365Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,51 +65,62 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.701Z"
+    "atualizadoEm": "2026-12-26T11:44:02.365Z"
   },
   {
-    "id": "auto-mercadolivre-ECONOMIZAMAIS30",
+    "id": "auto-mercadolivre-12PETSHOP12",
     "loja": "Mercado Livre",
-    "codigo": "ECONOMIZAMAIS30",
-    "descricao": "Cupom Mercado Livre Hoje de 30% OFF em Fones, Acessórios para Celular e Utilidades para Casa",
+    "codigo": "12PETSHOP12",
+    "descricao": "Cupom de 12% OFF em Produtos para Pets no Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.710Z"
+    "atualizadoEm": "2026-12-26T11:44:02.369Z"
+  },
+  {
+    "id": "auto-mercadolivre-10OFFPERFUMES",
+    "loja": "Mercado Livre",
+    "codigo": "10OFFPERFUMES",
+    "descricao": "Seleção de Perfumes com 10% OFF no Cupom Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-26T11:44:02.370Z"
+  },
+  {
+    "id": "auto-mercadolivre-KITSDEPRESENTE",
+    "loja": "Mercado Livre",
+    "codigo": "KITSDEPRESENTE",
+    "descricao": "15% OFF no Cupom de Desconto Mercado Livre em Kits Presenteáveis",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-26T11:44:02.370Z"
+  },
+  {
+    "id": "auto-mercadolivre-VICHY15OFF",
+    "loja": "Mercado Livre",
+    "codigo": "VICHY15OFF",
+    "descricao": "15% OFF em Skincare no Cupom de Desconto Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-26T11:44:02.370Z"
   },
   {
     "id": "auto-mercadolivre-PRECOSPECIALML30",
     "loja": "Mercado Livre",
     "codigo": "PRECOSPECIALML30",
-    "descricao": "30% OFF no Cupom Mercado Livre com Limite de R$500 em Calçados, Óculos e Ferramentas",
+    "descricao": "Garanta 30% OFF em produtos selecionados com cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.710Z"
-  },
-  {
-    "id": "auto-mercadolivre-ECONOMIZAMAIS25",
-    "loja": "Mercado Livre",
-    "codigo": "ECONOMIZAMAIS25",
-    "descricao": "25% OFF em Informática, Moda e Produtos de Beleza usando Cupom Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.710Z"
-  },
-  {
-    "id": "auto-mercadolivre-ECONOMIACOMMELI25",
-    "loja": "Mercado Livre",
-    "codigo": "ECONOMIACOMMELI25",
-    "descricao": "Código Promocional de 25% OFF Acima de R$1 em Informática, Ferramentas e Móveis no Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:47.710Z"
+    "atualizadoEm": "2026-12-26T11:44:02.447Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -120,6 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-25T23:20:49.480Z"
+    "atualizadoEm": "2026-12-26T11:44:02.428Z"
   }
 ]
