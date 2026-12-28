@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.474Z"
+    "atualizadoEm": "2026-12-28T21:23:49.181Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.475Z"
+    "atualizadoEm": "2026-12-28T21:23:49.181Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,18 +54,51 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.475Z"
+    "atualizadoEm": "2026-12-28T21:23:49.181Z"
   },
   {
-    "id": "auto-amazon-CARTAONOVO70",
+    "id": "auto-amazon-PRIMEELETRO",
     "loja": "Amazon",
-    "codigo": "CARTAONOVO70",
-    "descricao": "Cupom Cartão Amazon de 25% OFF na Primeira Compra",
+    "codigo": "PRIMEELETRO",
+    "descricao": "Cupom Amazon de 15% OFF em Eletrônicos [PRIME]",
     "linkAfiliadoLoja": "https://www.amazon.com.br/deals?tag=sidaodicas-20",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.475Z"
+    "atualizadoEm": "2026-12-28T21:23:49.181Z"
+  },
+  {
+    "id": "auto-mercadolivre-ECONOMIZEI",
+    "loja": "Mercado Livre",
+    "codigo": "ECONOMIZEI",
+    "descricao": "Cupom Mercado Livre de 30% OFF em Até 300 itens",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+  },
+  {
+    "id": "auto-mercadolivre-PROMOCERTAML",
+    "loja": "Mercado Livre",
+    "codigo": "PROMOCERTAML",
+    "descricao": "Cupom Mercado Livre Hoje de 30% OFF em Roupas, Acessórios e Calçados",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+  },
+  {
+    "id": "auto-mercadolivre-SUPERPROMO",
+    "loja": "Mercado Livre",
+    "codigo": "SUPERPROMO",
+    "descricao": "20% OFF Acima de R$29 em Produtos Selecionados no Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-28T21:23:49.188Z"
   },
   {
     "id": "auto-mercadolivre-12PETSHOP12",
@@ -76,40 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.479Z"
-  },
-  {
-    "id": "auto-mercadolivre-10OFFPERFUMES",
-    "loja": "Mercado Livre",
-    "codigo": "10OFFPERFUMES",
-    "descricao": "Seleção de Perfumes com 10% OFF no Cupom Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.479Z"
-  },
-  {
-    "id": "auto-mercadolivre-KITSDEPRESENTE",
-    "loja": "Mercado Livre",
-    "codigo": "KITSDEPRESENTE",
-    "descricao": "15% OFF no Cupom de Desconto Mercado Livre em Kits Presenteáveis",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.479Z"
-  },
-  {
-    "id": "auto-mercadolivre-VICHY15OFF",
-    "loja": "Mercado Livre",
-    "codigo": "VICHY15OFF",
-    "descricao": "15% OFF em Skincare no Cupom de Desconto Mercado Livre",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:02.479Z"
+    "atualizadoEm": "2026-12-28T21:23:49.188Z"
   },
   {
     "id": "auto-mercadolivre-PRECOSPECIALML30",
@@ -120,7 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:03.088Z"
+    "atualizadoEm": "2026-12-28T21:23:49.776Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,6 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T11:44:03.077Z"
+    "atualizadoEm": "2026-12-28T21:23:50.091Z"
   }
 ]
