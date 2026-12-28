@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.462Z"
+    "atualizadoEm": "2026-12-28T11:44:02.474Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.463Z"
+    "atualizadoEm": "2026-12-28T11:44:02.475Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.463Z"
+    "atualizadoEm": "2026-12-28T11:44:02.475Z"
   },
   {
     "id": "auto-amazon-CARTAONOVO70",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.463Z"
+    "atualizadoEm": "2026-12-28T11:44:02.475Z"
   },
   {
     "id": "auto-mercadolivre-12PETSHOP12",
@@ -76,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.509Z"
+    "atualizadoEm": "2026-12-28T11:44:02.479Z"
   },
   {
     "id": "auto-mercadolivre-10OFFPERFUMES",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.509Z"
+    "atualizadoEm": "2026-12-28T11:44:02.479Z"
   },
   {
     "id": "auto-mercadolivre-KITSDEPRESENTE",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.509Z"
+    "atualizadoEm": "2026-12-28T11:44:02.479Z"
   },
   {
     "id": "auto-mercadolivre-VICHY15OFF",
@@ -109,7 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.509Z"
+    "atualizadoEm": "2026-12-28T11:44:02.479Z"
   },
   {
     "id": "auto-mercadolivre-PRECOSPECIALML30",
@@ -120,6 +120,17 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-27T22:47:53.968Z"
+    "atualizadoEm": "2026-12-28T11:44:03.088Z"
+  },
+  {
+    "id": "auto-shopee-AGORAVAI00AF",
+    "loja": "Shopee",
+    "codigo": "AGORAVAI00AF",
+    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-28T11:44:03.077Z"
   }
 ]
