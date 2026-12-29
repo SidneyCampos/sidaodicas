@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.181Z"
+    "atualizadoEm": "2026-12-29T11:44:02.541Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.181Z"
+    "atualizadoEm": "2026-12-29T11:44:02.541Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.181Z"
+    "atualizadoEm": "2026-12-29T11:44:02.541Z"
   },
   {
     "id": "auto-amazon-PRIMEELETRO",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.181Z"
+    "atualizadoEm": "2026-12-29T11:44:02.541Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,51 +76,51 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+    "atualizadoEm": "2026-12-29T11:44:02.560Z"
   },
   {
-    "id": "auto-mercadolivre-PROMOCERTAML",
+    "id": "auto-mercadolivre-LEVEAGORA35",
     "loja": "Mercado Livre",
-    "codigo": "PROMOCERTAML",
-    "descricao": "Cupom Mercado Livre Hoje de 30% OFF em Roupas, Acessórios e Calçados",
+    "codigo": "LEVEAGORA35",
+    "descricao": "Cupom Mercado Livre de 35% OFF em Ferramentas e Acessórios Automotivos",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+    "atualizadoEm": "2026-12-29T11:44:02.560Z"
   },
   {
-    "id": "auto-mercadolivre-SUPERPROMO",
+    "id": "auto-mercadolivre-POUPAAGORA35",
     "loja": "Mercado Livre",
-    "codigo": "SUPERPROMO",
-    "descricao": "20% OFF Acima de R$29 em Produtos Selecionados no Mercado Livre",
+    "codigo": "POUPAAGORA35",
+    "descricao": "Cupom Mercado Livre Hoje com 35% OFF em Produtos Selecionados",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+    "atualizadoEm": "2026-12-29T11:44:02.560Z"
   },
   {
-    "id": "auto-mercadolivre-12PETSHOP12",
+    "id": "auto-mercadolivre-PRECOESPECIAL30",
     "loja": "Mercado Livre",
-    "codigo": "12PETSHOP12",
-    "descricao": "Cupom de 12% OFF em Produtos para Pets no Mercado Livre",
+    "codigo": "PRECOESPECIAL30",
+    "descricao": "Cupom de Desconto Mercado Livre: 30% OFF em Brinquedos e Jogos",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.188Z"
+    "atualizadoEm": "2026-12-29T11:44:02.560Z"
   },
   {
-    "id": "auto-mercadolivre-PRECOSPECIALML30",
+    "id": "auto-mercadolivre-QUEROPROMOS20",
     "loja": "Mercado Livre",
-    "codigo": "PRECOSPECIALML30",
-    "descricao": "Garanta 30% OFF em produtos selecionados com cupom Mercado Livre",
+    "codigo": "QUEROPROMOS20",
+    "descricao": "Cupom de desconto Mercado Livre: 20% OFF em produtos selecionados",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:49.776Z"
+    "atualizadoEm": "2026-12-29T11:44:03.094Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,6 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-28T21:23:50.091Z"
+    "atualizadoEm": "2026-12-29T11:44:03.146Z"
   }
 ]
