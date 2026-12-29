@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.541Z"
+    "atualizadoEm": "2026-12-29T18:35:33.704Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.541Z"
+    "atualizadoEm": "2026-12-29T18:35:33.704Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.541Z"
+    "atualizadoEm": "2026-12-29T18:35:33.704Z"
   },
   {
     "id": "auto-amazon-PRIMEELETRO",
@@ -65,7 +65,29 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.541Z"
+    "atualizadoEm": "2026-12-29T18:35:33.704Z"
+  },
+  {
+    "id": "auto-mercadolivre-PROMOCERTAML",
+    "loja": "Mercado Livre",
+    "codigo": "PROMOCERTAML",
+    "descricao": "Cupom Mercado Livre Hoje de 30% OFF em Produtos Selecionados",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-29T18:35:33.605Z"
+  },
+  {
+    "id": "auto-mercadolivre-CLIENTETOP",
+    "loja": "Mercado Livre",
+    "codigo": "CLIENTETOP",
+    "descricao": "Seleção de Tecnologia, Esporte e Moda com 25% OFF no Cupom Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-29T18:35:33.605Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -76,40 +98,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.560Z"
+    "atualizadoEm": "2026-12-29T18:35:33.605Z"
   },
   {
-    "id": "auto-mercadolivre-LEVEAGORA35",
+    "id": "auto-mercadolivre-DESCONTOEXTRA30",
     "loja": "Mercado Livre",
-    "codigo": "LEVEAGORA35",
-    "descricao": "Cupom Mercado Livre de 35% OFF em Ferramentas e Acessórios Automotivos",
+    "codigo": "DESCONTOEXTRA30",
+    "descricao": "Cupom Mercado Livre de 30% OFF em Itens de Casa e Decoração",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.560Z"
-  },
-  {
-    "id": "auto-mercadolivre-POUPAAGORA35",
-    "loja": "Mercado Livre",
-    "codigo": "POUPAAGORA35",
-    "descricao": "Cupom Mercado Livre Hoje com 35% OFF em Produtos Selecionados",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.560Z"
-  },
-  {
-    "id": "auto-mercadolivre-PRECOESPECIAL30",
-    "loja": "Mercado Livre",
-    "codigo": "PRECOESPECIAL30",
-    "descricao": "Cupom de Desconto Mercado Livre: 30% OFF em Brinquedos e Jogos",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:02.560Z"
+    "atualizadoEm": "2026-12-29T18:35:33.605Z"
   },
   {
     "id": "auto-mercadolivre-QUEROPROMOS20",
@@ -120,7 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:03.094Z"
+    "atualizadoEm": "2026-12-29T18:35:34.421Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,6 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T11:44:03.146Z"
+    "atualizadoEm": "2026-12-29T18:35:34.610Z"
   }
 ]
