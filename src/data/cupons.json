@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.704Z"
+    "atualizadoEm": "2026-12-30T00:12:08.610Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.704Z"
+    "atualizadoEm": "2026-12-30T00:12:08.610Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.704Z"
+    "atualizadoEm": "2026-12-30T00:12:08.610Z"
   },
   {
     "id": "auto-amazon-PRIMEELETRO",
@@ -65,7 +65,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.704Z"
+    "atualizadoEm": "2026-12-30T00:12:08.610Z"
+  },
+  {
+    "id": "auto-mercadolivre-CLIENTETOP",
+    "loja": "Mercado Livre",
+    "codigo": "CLIENTETOP",
+    "descricao": "Cupom Mercado Livre de 25% OFF em Tecnologia, Esporte e Moda",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-30T00:12:08.594Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -76,18 +87,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.605Z"
+    "atualizadoEm": "2026-12-30T00:12:08.594Z"
   },
   {
-    "id": "auto-mercadolivre-CLIENTETOP",
+    "id": "auto-mercadolivre-DESCONTOEXTRA30",
     "loja": "Mercado Livre",
-    "codigo": "CLIENTETOP",
-    "descricao": "Seleção de Tecnologia, Esporte e Moda com 25% OFF no Cupom Mercado Livre",
+    "codigo": "DESCONTOEXTRA30",
+    "descricao": "30% OFF em Itens de Casa e Decoração com Cupom Mercado Livre",
     "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.605Z"
+    "atualizadoEm": "2026-12-30T00:12:08.594Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -98,18 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.605Z"
-  },
-  {
-    "id": "auto-mercadolivre-DESCONTOEXTRA30",
-    "loja": "Mercado Livre",
-    "codigo": "DESCONTOEXTRA30",
-    "descricao": "Cupom Mercado Livre de 30% OFF em Itens de Casa e Decoração",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:33.605Z"
+    "atualizadoEm": "2026-12-30T00:12:08.594Z"
   },
   {
     "id": "auto-mercadolivre-QUEROPROMOS20",
@@ -120,7 +120,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:34.421Z"
+    "atualizadoEm": "2026-12-30T00:12:09.079Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,6 +131,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-29T18:35:34.610Z"
+    "atualizadoEm": "2026-12-30T00:12:10.104Z"
   }
 ]
