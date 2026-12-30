@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.610Z"
+    "atualizadoEm": "2026-12-30T11:44:02.554Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.610Z"
+    "atualizadoEm": "2026-12-30T11:44:02.554Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.610Z"
+    "atualizadoEm": "2026-12-30T11:44:02.554Z"
   },
   {
     "id": "auto-amazon-PRIMEELETRO",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.610Z"
+    "atualizadoEm": "2026-12-30T11:44:02.554Z"
   },
   {
     "id": "auto-mercadolivre-CLIENTETOP",
@@ -76,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.594Z"
+    "atualizadoEm": "2026-12-30T11:44:02.575Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.594Z"
+    "atualizadoEm": "2026-12-30T11:44:02.575Z"
   },
   {
     "id": "auto-mercadolivre-DESCONTOEXTRA30",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.594Z"
+    "atualizadoEm": "2026-12-30T11:44:02.575Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -109,18 +109,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:08.594Z"
-  },
-  {
-    "id": "auto-mercadolivre-QUEROPROMOS20",
-    "loja": "Mercado Livre",
-    "codigo": "QUEROPROMOS20",
-    "descricao": "Cupom de desconto Mercado Livre: 20% OFF em produtos selecionados",
-    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
-    "validade": "Ativo hoje • Uso limitado",
-    "autoSynced": true,
-    "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:09.079Z"
+    "atualizadoEm": "2026-12-30T11:44:02.575Z"
   },
   {
     "id": "auto-shopee-AGORAVAI00AF",
@@ -131,6 +120,6 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-30T00:12:10.104Z"
+    "atualizadoEm": "2026-12-30T11:44:02.717Z"
   }
 ]
