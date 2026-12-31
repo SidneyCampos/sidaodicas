@@ -32,7 +32,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.141Z"
+    "atualizadoEm": "2026-12-31T11:44:02.341Z"
   },
   {
     "id": "auto-amazon-10OFFAMAZON",
@@ -43,7 +43,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.141Z"
+    "atualizadoEm": "2026-12-31T11:44:02.342Z"
   },
   {
     "id": "auto-amazon-ELO20PRIME",
@@ -54,7 +54,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.141Z"
+    "atualizadoEm": "2026-12-31T11:44:02.342Z"
   },
   {
     "id": "auto-amazon-PRIMEELETRO",
@@ -65,7 +65,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.141Z"
+    "atualizadoEm": "2026-12-31T11:44:02.342Z"
   },
   {
     "id": "auto-mercadolivre-PROMOCERTAML",
@@ -76,7 +76,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.152Z"
+    "atualizadoEm": "2026-12-31T11:44:02.354Z"
   },
   {
     "id": "auto-mercadolivre-CLIENTETOP",
@@ -87,7 +87,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.152Z"
+    "atualizadoEm": "2026-12-31T11:44:02.354Z"
   },
   {
     "id": "auto-mercadolivre-DESCONTOEXTRA30",
@@ -98,7 +98,7 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.152Z"
+    "atualizadoEm": "2026-12-31T11:44:02.354Z"
   },
   {
     "id": "auto-mercadolivre-ECONOMIZEI",
@@ -109,7 +109,18 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.152Z"
+    "atualizadoEm": "2026-12-31T11:44:02.354Z"
+  },
+  {
+    "id": "auto-mercadolivre-SEUFAVORITO30",
+    "loja": "Mercado Livre",
+    "codigo": "SEUFAVORITO30",
+    "descricao": "Garanta 30% OFF em produtos selecionados com cupom Mercado Livre",
+    "linkAfiliadoLoja": "https://www.mercadolivre.com.br/social/casi3341967",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-31T11:44:02.635Z"
   },
   {
     "id": "auto-shopee-DEZESPORTE15OFF",
@@ -120,6 +131,17 @@
     "validade": "Ativo hoje • Uso limitado",
     "autoSynced": true,
     "fonte": "auto",
-    "atualizadoEm": "2026-12-31T00:21:57.137Z"
+    "atualizadoEm": "2026-12-31T11:44:02.358Z"
+  },
+  {
+    "id": "auto-shopee-AGORAVAI00AF",
+    "loja": "Shopee",
+    "codigo": "AGORAVAI00AF",
+    "descricao": "Use o cupom Shopee e ganhe R$ 20 OFF",
+    "linkAfiliadoLoja": "https://shopee.com.br/m/cupons-diarios",
+    "validade": "Ativo hoje • Uso limitado",
+    "autoSynced": true,
+    "fonte": "auto",
+    "atualizadoEm": "2026-12-31T11:44:02.489Z"
   }
 ]
